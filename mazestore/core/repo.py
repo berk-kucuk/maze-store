@@ -29,7 +29,7 @@ from pathlib import Path
 from mazestore.core.dbparse import MAX_DB_BYTES, RepoPackage, read_db
 
 REPO = "mazelinux"
-DEFAULT_SERVER = "https://mazerepo.berkkucukk.com.tr/packages"
+DEFAULT_SERVER = "https://repo.mazelinux.com.tr/packages"
 SYNC_DB = Path("/var/lib/pacman/sync") / f"{REPO}.db"
 
 

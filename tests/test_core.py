@@ -230,7 +230,7 @@ class External(unittest.TestCase):
 
 
 class SinglePackage(unittest.TestCase):
-    URL = "https://mazerepo.berkkucukk.com.tr/packages/maze-terminal-1.1.1-3-x86_64.pkg.tar.zst"
+    URL = "https://repo.mazelinux.com.tr/packages/maze-terminal-1.1.1-3-x86_64.pkg.tar.zst"
 
     def test_install_file_is_just_that_file(self):
         argv = actions.pacman_argv("install-file", [self.URL])

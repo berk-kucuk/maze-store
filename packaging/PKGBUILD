@@ -5,10 +5,10 @@
 
 pkgname=maze-store
 pkgver=1.7.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Maze Store — browse and install Maze Linux apps; installs run in a terminal and sudo asks for your password"
 arch=('any')
-url="https://mazelinux.berkkucukk.com.tr"
+url="https://mazelinux.com.tr"
 license=('GPL3')
 
 # Deliberately no polkit rule, no setuid helper and no system service: the store
