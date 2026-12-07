@@ -31,7 +31,6 @@ src/
 .DS_Store
 
 # local tooling
-.claude/
 *.log
 
 # secrets that must never be committed
